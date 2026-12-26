@@ -1,4 +1,4 @@
-package org.arcticquests.dev.foxspirits.mixin;
+package org.arcticquests.dev.fox_spirits.mixin;
 
 import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;

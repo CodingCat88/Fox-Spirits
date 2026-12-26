@@ -1,4 +1,4 @@
-package org.arcticquests.dev.foxspirits;
+package org.arcticquests.dev.fox_spirits;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;

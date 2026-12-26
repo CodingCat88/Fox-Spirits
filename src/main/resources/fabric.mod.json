@@ -1,29 +1,32 @@
 {
 	"schemaVersion": 1,
-	"id": "foxspirits",
+	"id": "fox_spirits",
 	"version": "${version}",
 	"name": "Fox Spirits",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "A awesome mod about kitsune from japanese folklore, made for ModFest: Sidequest",
 	"authors": [
-		"Me!"
+		"CodingCat08",
+		"JaiiDead",
+		"xQuiekel",
+		"evokerking1"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/CodingCat88/Fox-Spirits",
+		"sources": "https://github.com/CodingCat88/Fox-Spirits/issues"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/foxspirits/icon.png",
+	"license": "MIT",
+	"icon": "assets/fox_spirits/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"org.arcticquests.dev.foxspirits.FoxSpirits"
+			"org.arcticquests.dev.fox_spirits.FoxSpirits"
 		],
 		"fabric-datagen": [
-			"org.arcticquests.dev.foxspirits.FoxSpiritsDataGenerator"
+			"org.arcticquests.dev.fox_spirits.FoxSpiritsDataGenerator"
 		]
 	},
 	"mixins": [
-		"foxspirits.mixins.json"
+		"fox_spirits.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
