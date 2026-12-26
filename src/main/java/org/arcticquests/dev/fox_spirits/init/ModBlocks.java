@@ -18,7 +18,7 @@ public class ModBlocks {
 
     public static final Block KITSUNE_STATUE = registerBlock("kitsune_statue",
             properties -> new Block(properties.strength(4f)
-                    .requiresCorrectToolForDrops().sound(BlockSoundSets.AMETHYST_BLOCK)));
+                    .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
 
 
 
