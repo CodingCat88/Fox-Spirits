@@ -1,0 +1,26 @@
+package org.arcticquests.dev.fox_spirits.init;
+
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.ItemStack;
+import org.arcticquests.dev.fox_spirits.FoxSpirits;
+
+public class ModCreativeTabs {
+
+    public static final CreativeModeTab FOX_SPIRITS_TAB = Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+            Identifier.fromNamespaceAndPath(FoxSpirits.MOD_ID, "fox_spirits_items"),
+            FabricCreativeModeTab.builder()
+                    .icon(() -> new ItemStack(ModItems.KITSUNE_JEWEL))
+                    .title(Component.translatable("creativeTab.fox_spirits.items"))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.KITSUNE_JEWEL);
+                    })
+                    .build()
+    );
+
+    public static void init() {}
+}

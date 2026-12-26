@@ -4,6 +4,8 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import org.arcticquests.dev.fox_spirits.init.ModCreativeTabs;
+import org.arcticquests.dev.fox_spirits.init.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -14,6 +16,8 @@ public class FoxSpirits implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModCreativeTabs.init();
+		ModItems.init();
 		LOGGER.info("Hello ModFest!");
 	}
 
