@@ -18,6 +18,7 @@ public class ModCreativeTabs {
                     .title(Component.translatable("creativeTab.fox_spirits.items"))
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.KITSUNE_JEWEL);
+                        output.accept(ModBlocks.KITSUNE_STATUE);
                     })
                     .build()
     );

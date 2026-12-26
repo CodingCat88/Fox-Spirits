@@ -1,5 +1,7 @@
 {
   "creativeTab.fox_spirits.items": "Fox Spirits",
 
-  "item.fox_spirits.kitsune_jewel": "Kitsune Jewel"
+  "item.fox_spirits.kitsune_jewel": "Kitsune Jewel",
+
+  "block.fox_spirits.kitsune_statue": "Kitsune Statue"
 }

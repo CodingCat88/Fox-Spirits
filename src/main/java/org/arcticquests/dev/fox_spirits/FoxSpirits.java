@@ -6,6 +6,8 @@ import net.minecraft.resources.Identifier;
 
 import org.arcticquests.dev.fox_spirits.init.ModCreativeTabs;
 import org.arcticquests.dev.fox_spirits.init.ModItems;
+import org.arcticquests.dev.fox_spirits.init.ModBlocks;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -16,9 +18,10 @@ public class FoxSpirits implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		ModCreativeTabs.init();
-		ModItems.init();
 		LOGGER.info("Hello ModFest!");
+        ModCreativeTabs.init();
+        ModItems.init();
+        ModBlocks.init();
 	}
 
 	public static Identifier id(String path) {
