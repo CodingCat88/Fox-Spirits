@@ -19,6 +19,7 @@ public class ModCreativeTabs {
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.KITSUNE_JEWEL);
                         output.accept(ModBlocks.KITSUNE_STATUE);
+                        output.accept(ModItems.SOYBEAN);
                     })
                     .build()
     );

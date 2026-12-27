@@ -5,6 +5,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
 import org.arcticquests.dev.fox_spirits.FoxSpirits;
@@ -16,7 +17,11 @@ public class ModItems {
 
     //TODO Add custom item class and handle the whole kitsune transformation there
     public static final Item KITSUNE_JEWEL = registerItem("kitsune_jewel", properties -> new Item(
-            properties.rarity(Rarity.EPIC).stacksTo(1)
+            properties.rarity(Rarity.EPIC).stacksTo(1).fireResistant()
+    ));
+
+    public static final Item SOYBEAN = registerItem("soybean", properties -> new BlockItem(
+            ModBlocks.SOYBEAN_CROP, properties.useItemDescriptionPrefix()
     ));
 
 
