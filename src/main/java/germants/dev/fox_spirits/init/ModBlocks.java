@@ -1,5 +1,7 @@
 package germants.dev.fox_spirits.init;
 
+import germants.dev.fox_spirits.init.block.PaperLanternBlock;
+import germants.dev.fox_spirits.init.block.StoneLanternBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -25,6 +27,14 @@ public class ModBlocks {
 
     public static final Block SOYBEAN_CROP = registerBlockWithoutBlockItem("soybean_crop",
             properties -> new SoybeanCropBlock(properties.noCollision().randomTicks().instabreak().sound(BlockSoundSets.CROP).pushReaction(PushReaction.POPPED)));
+
+    public static final Block PAPER_LANTERN = registerBlock("paper_lantern",
+            properties -> new PaperLanternBlock(properties.strength(0.5f)
+                    .sound(BlockSoundSets.SCAFFOLDING).noOcclusion().lightLevel(state -> state.getValue(PaperLanternBlock.CLICKED) ? 15 : 0)));
+
+    public static final Block STONE_LANTERN = registerBlock("stone_lantern",
+            properties -> new StoneLanternBlock(properties.strength(2.0f).requiresCorrectToolForDrops()
+                    .sound(BlockSoundSets.STONE).noOcclusion().lightLevel(state -> state.getValue(StoneLanternBlock.CLICKED) ? 15 : 0)));
 
 
 

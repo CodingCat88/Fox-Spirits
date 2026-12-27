@@ -20,8 +20,8 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
     public void generate() {
 
         dropSelf(ModBlocks.KITSUNE_STATUE);
-
-
+        dropSelf(ModBlocks.PAPER_LANTERN);
+        dropSelf(ModBlocks.STONE_LANTERN);
 
         this.add(ModBlocks.SOYBEAN_CROP, this.createCropDrops(ModBlocks.SOYBEAN_CROP, ModItems.SOYBEAN, ModItems.SOYBEAN,
                 MatchBlock.blockMatches(

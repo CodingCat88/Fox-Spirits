@@ -23,6 +23,8 @@ public class ModCreativeTabs {
                         output.accept(ModItems.SOY_MILK);
                         output.accept(ModItems.TOFU);
                         output.accept(ModItems.FRIED_TOFU);
+                        output.accept(ModBlocks.PAPER_LANTERN);
+                        output.accept(ModBlocks.STONE_LANTERN);
                     })
                     .build()
     );

@@ -9,6 +9,8 @@
 
   "block.fox_spirits.kitsune_statue": "Kitsune Statue",
   "block.fox_spirits.soybean_crop": "Soybean Crop",
+  "block.fox_spirits.paper_lantern": "Paper Lantern",
+  "block.fox_spirits.stone_lantern": "Stone Lantern",
 
   "kitsune_merchant.title": "%s - %s",
   "kitsune_merchant.level.1": "Awakened",
