@@ -7,8 +7,10 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.Rarity;
 import germants.dev.fox_spirits.FoxSpirits;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
 import java.util.function.Function;
 
@@ -21,7 +23,7 @@ public class ModItems {
     ));
 
     public static final Item SOYBEAN = registerItem("soybean", properties -> new BlockItem(
-            ModBlocks.SOYBEAN_CROP, properties.useItemDescriptionPrefix()
+            ModBlocks.SOYBEAN_CROP, properties.useItemDescriptionPrefix().compostable(ContextIntProviders.COMPOSTABLE_MEDIUM)
     ));
 
     public static final Item TOFU = registerItem("tofu", properties -> new Item(
@@ -33,7 +35,7 @@ public class ModItems {
     ));
 
     public static final Item SOY_MILK = registerItem("soy_milk", properties -> new Item(
-            properties.food(ModFoods.SOY_MILK, ModFoods.SOY_MILK_CONSUMABLE)
+            properties.food(ModFoods.SOY_MILK, ModFoods.SOY_MILK_CONSUMABLE).craftRemainder(Items.BUCKET).usingConvertsTo(Items.BUCKET).stacksTo(1)
     ));
 
 

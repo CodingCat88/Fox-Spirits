@@ -8,8 +8,9 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import germants.dev.fox_spirits.init.ModItems;
 
+//TODO Change this so it works like sweet berries with harvesting resetting it to stage 4
 public class SoybeanCropBlock extends CropBlock {
-    public static final int MAX_AGE = 5;
+    public static final int MAX_AGE = 7;
     public static final IntegerProperty AGE = IntegerProperty.create("age", 0, MAX_AGE);
 
 

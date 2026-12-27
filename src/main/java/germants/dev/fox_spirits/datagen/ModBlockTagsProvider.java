@@ -24,5 +24,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
         tag(BlockTags.CROPS)
                 .add(ModBlocks.getRK(ModBlocks.SOYBEAN_CROP));
+        tag(BlockTags.MAINTAINS_FARMLAND)
+                .add(ModBlocks.getRK(ModBlocks.SOYBEAN_CROP));
+        tag(BlockTags.WASHED_AWAY_BY_FLUIDS)
+                .add(ModBlocks.getRK(ModBlocks.SOYBEAN_CROP));
     }
 }
