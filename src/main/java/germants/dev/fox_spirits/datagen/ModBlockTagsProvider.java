@@ -16,10 +16,12 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         builder(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.KITSUNE_STATUE.properties().blockId());
+                .add(ModBlocks.KITSUNE_STATUE.properties().blockId())
+                .add(ModBlocks.STONE_LANTERN.properties().blockId());
 
         builder(BlockTags.NEEDS_STONE_TOOL)
-                .add(ModBlocks.KITSUNE_STATUE.properties().blockId());
+                .add(ModBlocks.KITSUNE_STATUE.properties().blockId())
+                .add(ModBlocks.STONE_LANTERN.properties().blockId());
 
 
         tag(BlockTags.CROPS)
