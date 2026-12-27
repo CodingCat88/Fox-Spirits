@@ -1,13 +1,12 @@
-package org.arcticquests.dev.fox_spirits.init;
+package germants.dev.fox_spirits.init;
 
 import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.entity.animal.fox.Fox;
 import net.minecraft.world.level.block.entity.BlockEntityType;
-import org.arcticquests.dev.fox_spirits.FoxSpirits;
-import org.arcticquests.dev.fox_spirits.init.block.entity.KitsuneStatueEntity;
+import germants.dev.fox_spirits.FoxSpirits;
+import germants.dev.fox_spirits.init.block.entity.KitsuneStatueEntity;
 
 public class ModBlockEntities {
     public static final BlockEntityType<KitsuneStatueEntity> KITSUNE_STATUE_ENTTIY =

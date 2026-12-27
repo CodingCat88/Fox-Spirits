@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "org.arcticquests.dev.fox_spirits.mixin",
+  "package": "germants.dev.fox_spirits.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "MerchantMenuMixin",

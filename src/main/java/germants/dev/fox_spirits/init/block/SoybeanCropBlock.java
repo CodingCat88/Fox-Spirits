@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.init.block;
+package germants.dev.fox_spirits.init.block;
 
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
@@ -6,7 +6,7 @@ import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
-import org.arcticquests.dev.fox_spirits.init.ModItems;
+import germants.dev.fox_spirits.init.ModItems;
 
 public class SoybeanCropBlock extends CropBlock {
     public static final int MAX_AGE = 5;

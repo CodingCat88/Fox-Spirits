@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.init.block.entity;
+package germants.dev.fox_spirits.init.block.entity;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
@@ -16,8 +16,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.AABB;
-import org.arcticquests.dev.fox_spirits.init.ModBlockEntities;
-import org.arcticquests.dev.fox_spirits.init.ModItems;
+import germants.dev.fox_spirits.init.ModBlockEntities;
+import germants.dev.fox_spirits.init.ModItems;
 import org.jspecify.annotations.Nullable;
 
 public class KitsuneStatueEntity extends BlockEntity implements Merchant {

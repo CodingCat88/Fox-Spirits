@@ -1,10 +1,10 @@
-package org.arcticquests.dev.fox_spirits.datagen;
+package germants.dev.fox_spirits.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.BlockTags;
-import org.arcticquests.dev.fox_spirits.init.ModBlocks;
+import germants.dev.fox_spirits.init.ModBlocks;
 
 import java.util.concurrent.CompletableFuture;
 

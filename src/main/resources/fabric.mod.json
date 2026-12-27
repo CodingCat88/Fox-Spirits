@@ -19,10 +19,13 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"org.arcticquests.dev.fox_spirits.FoxSpirits"
+          "germants.dev.fox_spirits.FoxSpirits"
+		],
+		"client": [
+			"germants.dev.fox_spirits.FoxSpiritsClient"
 		],
 		"fabric-datagen": [
-			"org.arcticquests.dev.fox_spirits.FoxSpiritsDataGenerator"
+          "germants.dev.fox_spirits.FoxSpiritsDataGenerator"
 		]
 	},
 	"mixins": [

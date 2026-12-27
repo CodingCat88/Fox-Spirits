@@ -1,13 +1,13 @@
-package org.arcticquests.dev.fox_spirits;
+package germants.dev.fox_spirits;
 
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
-import org.arcticquests.dev.fox_spirits.init.ModBlockEntities;
-import org.arcticquests.dev.fox_spirits.init.ModCreativeTabs;
-import org.arcticquests.dev.fox_spirits.init.ModItems;
-import org.arcticquests.dev.fox_spirits.init.ModBlocks;
+import germants.dev.fox_spirits.init.ModBlockEntities;
+import germants.dev.fox_spirits.init.ModCreativeTabs;
+import germants.dev.fox_spirits.init.ModItems;
+import germants.dev.fox_spirits.init.ModBlocks;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

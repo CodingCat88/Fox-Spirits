@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.init;
+package germants.dev.fox_spirits.init;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -8,7 +8,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
-import org.arcticquests.dev.fox_spirits.FoxSpirits;
+import germants.dev.fox_spirits.FoxSpirits;
 
 import java.util.function.Function;
 
@@ -22,6 +22,18 @@ public class ModItems {
 
     public static final Item SOYBEAN = registerItem("soybean", properties -> new BlockItem(
             ModBlocks.SOYBEAN_CROP, properties.useItemDescriptionPrefix()
+    ));
+
+    public static final Item TOFU = registerItem("tofu", properties -> new Item(
+            properties.food(ModFoods.TOFU, ModFoods.TOFU_CONSUMABLE)
+    ));
+
+    public static final Item FRIED_TOFU = registerItem("fried_tofu", properties -> new Item(
+            properties.food(ModFoods.FRIED_TOFU, ModFoods.FRIED_TOFU_CONSUMABLE)
+    ));
+
+    public static final Item SOY_MILK = registerItem("soy_milk", properties -> new Item(
+            properties.food(ModFoods.SOY_MILK, ModFoods.SOY_MILK_CONSUMABLE)
     ));
 
 

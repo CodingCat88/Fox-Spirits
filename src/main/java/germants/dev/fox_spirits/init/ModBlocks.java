@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.init;
+package germants.dev.fox_spirits.init;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -11,9 +11,9 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
-import org.arcticquests.dev.fox_spirits.FoxSpirits;
-import org.arcticquests.dev.fox_spirits.init.block.KitsuneStatue;
-import org.arcticquests.dev.fox_spirits.init.block.SoybeanCropBlock;
+import germants.dev.fox_spirits.FoxSpirits;
+import germants.dev.fox_spirits.init.block.KitsuneStatue;
+import germants.dev.fox_spirits.init.block.SoybeanCropBlock;
 
 import java.util.function.Function;
 
@@ -21,7 +21,7 @@ public class ModBlocks {
 
     public static final Block KITSUNE_STATUE = registerBlock("kitsune_statue",
             properties -> new KitsuneStatue(properties.strength(4f)
-                    .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
+                    .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE).noOcclusion()));
 
     public static final Block SOYBEAN_CROP = registerBlockWithoutBlockItem("soybean_crop",
             properties -> new SoybeanCropBlock(properties.noCollision().randomTicks().instabreak().sound(BlockSoundSets.CROP).pushReaction(PushReaction.POPPED)));

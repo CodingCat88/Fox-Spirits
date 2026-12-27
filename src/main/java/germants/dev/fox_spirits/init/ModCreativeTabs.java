@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.init;
+package germants.dev.fox_spirits.init;
 
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.minecraft.core.Registry;
@@ -7,7 +7,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
-import org.arcticquests.dev.fox_spirits.FoxSpirits;
+import germants.dev.fox_spirits.FoxSpirits;
 
 public class ModCreativeTabs {
 
@@ -20,6 +20,9 @@ public class ModCreativeTabs {
                         output.accept(ModItems.KITSUNE_JEWEL);
                         output.accept(ModBlocks.KITSUNE_STATUE);
                         output.accept(ModItems.SOYBEAN);
+                        output.accept(ModItems.SOY_MILK);
+                        output.accept(ModItems.TOFU);
+                        output.accept(ModItems.FRIED_TOFU);
                     })
                     .build()
     );

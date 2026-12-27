@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.mixin;
+package germants.dev.fox_spirits.mixin;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.GuiPipeline;
@@ -9,7 +9,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.MerchantMenu;
-import org.arcticquests.dev.fox_spirits.init.block.entity.KitsuneStatueEntity;
+import germants.dev.fox_spirits.init.block.entity.KitsuneStatueEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;

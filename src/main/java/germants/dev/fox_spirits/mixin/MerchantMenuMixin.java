@@ -1,4 +1,4 @@
-package org.arcticquests.dev.fox_spirits.mixin;
+package germants.dev.fox_spirits.mixin;
 
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.inventory.MerchantMenu;
