@@ -20,5 +20,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
         builder(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.KITSUNE_STATUE.properties().blockId());
+
+
+        tag(BlockTags.CROPS)
+                .add(ModBlocks.getRK(ModBlocks.SOYBEAN_CROP));
     }
 }

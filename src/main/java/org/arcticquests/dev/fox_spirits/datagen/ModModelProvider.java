@@ -7,6 +7,7 @@ import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.ModelTemplates;
 import org.arcticquests.dev.fox_spirits.init.ModBlocks;
 import org.arcticquests.dev.fox_spirits.init.ModItems;
+import org.arcticquests.dev.fox_spirits.init.block.SoybeanCropBlock;
 
 public class ModModelProvider extends FabricModelProvider {
     public ModModelProvider(FabricPackOutput output) {
@@ -15,7 +16,8 @@ public class ModModelProvider extends FabricModelProvider {
 
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
-        blockModelGenerators.createTrivialCube(ModBlocks.KITSUNE_STATUE);
+        blockModelGenerators.createNonTemplateModelBlock(ModBlocks.KITSUNE_STATUE);
+        blockModelGenerators.createCropBlock(ModBlocks.SOYBEAN_CROP, SoybeanCropBlock.AGE, 0, 1, 2, 3, 4, 5);
     }
 
     @Override

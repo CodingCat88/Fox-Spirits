@@ -2,8 +2,13 @@ package org.arcticquests.dev.fox_spirits.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootSubProvider;
+import net.minecraft.advancements.predicates.StatePropertiesPredicate;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.storage.loot.predicates.MatchBlock;
 import org.arcticquests.dev.fox_spirits.init.ModBlocks;
+import org.arcticquests.dev.fox_spirits.init.ModItems;
+import org.arcticquests.dev.fox_spirits.init.block.SoybeanCropBlock;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -17,5 +22,15 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
         dropSelf(ModBlocks.KITSUNE_STATUE);
 
+
+
+        this.add(ModBlocks.SOYBEAN_CROP, this.createCropDrops(ModBlocks.SOYBEAN_CROP, ModItems.SOYBEAN, ModItems.SOYBEAN,
+                MatchBlock.blockMatches(
+                        this.blocks,
+                        ModBlocks.SOYBEAN_CROP,
+                        StatePropertiesPredicate.Builder.properties()
+                                .hasProperty(SoybeanCropBlock.AGE, SoybeanCropBlock.MAX_AGE)
+                )
+        ));
     }
 }
