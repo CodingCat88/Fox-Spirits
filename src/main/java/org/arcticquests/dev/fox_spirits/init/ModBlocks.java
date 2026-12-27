@@ -11,13 +11,14 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import org.arcticquests.dev.fox_spirits.FoxSpirits;
+import org.arcticquests.dev.fox_spirits.init.block.KitsuneStatue;
 
 import java.util.function.Function;
 
 public class ModBlocks {
 
     public static final Block KITSUNE_STATUE = registerBlock("kitsune_statue",
-            properties -> new Block(properties.strength(4f)
+            properties -> new KitsuneStatue(properties.strength(4f)
                     .requiresCorrectToolForDrops().sound(BlockSoundSets.STONE)));
 
 

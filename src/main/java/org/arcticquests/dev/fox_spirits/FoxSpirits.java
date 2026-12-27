@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import org.arcticquests.dev.fox_spirits.init.ModBlockEntities;
 import org.arcticquests.dev.fox_spirits.init.ModCreativeTabs;
 import org.arcticquests.dev.fox_spirits.init.ModItems;
 import org.arcticquests.dev.fox_spirits.init.ModBlocks;
@@ -22,6 +23,7 @@ public class FoxSpirits implements ModInitializer {
         ModCreativeTabs.init();
         ModItems.init();
         ModBlocks.init();
+		ModBlockEntities.init();
 	}
 
 	public static Identifier id(String path) {

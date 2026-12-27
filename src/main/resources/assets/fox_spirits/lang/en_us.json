@@ -3,5 +3,11 @@
 
   "item.fox_spirits.kitsune_jewel": "Kitsune Jewel",
 
-  "block.fox_spirits.kitsune_statue": "Kitsune Statue"
+  "block.fox_spirits.kitsune_statue": "Kitsune Statue",
+
+  "kitsune_merchant.title": "%s - %s",
+  "kitsune_merchant.level.1": "Awakened",
+  "kitsune_merchant.level.2": "Devoted",
+  "kitsune_merchant.level.3": "Ascended"
+
 }

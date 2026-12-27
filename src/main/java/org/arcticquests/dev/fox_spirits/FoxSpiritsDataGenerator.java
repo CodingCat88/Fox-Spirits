@@ -2,6 +2,8 @@ package org.arcticquests.dev.fox_spirits;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
+import org.arcticquests.dev.fox_spirits.datagen.ModBlockLootTableProvider;
+import org.arcticquests.dev.fox_spirits.datagen.ModBlockTagsProvider;
 import org.arcticquests.dev.fox_spirits.datagen.ModModelProvider;
 
 public class FoxSpiritsDataGenerator implements DataGeneratorEntrypoint {
@@ -10,5 +12,7 @@ public class FoxSpiritsDataGenerator implements DataGeneratorEntrypoint {
 		var pack = fabricDataGenerator.createPack();
 
 		pack.addProvider(ModModelProvider::new);
+		pack.addProvider(ModBlockTagsProvider::new);
+		pack.addProvider(ModBlockLootTableProvider::new);
 	}
 }
