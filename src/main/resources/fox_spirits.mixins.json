@@ -4,7 +4,10 @@
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "MerchantMenuMixin",
-    "MerchantScreenMixin"
+    "MerchantScreenMixin",
+    "CraftingRecipeMixin",
+    "AbstractFurnaceBlockEntityMixin",
+    "WolfMixin"
   ],
   "injectors": {
     "defaultRequire": 1
