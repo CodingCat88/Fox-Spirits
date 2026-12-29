@@ -1,14 +1,9 @@
 package germants.dev.fox_spirits;
 
+import germants.dev.fox_spirits.init.*;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
-
-import germants.dev.fox_spirits.init.ModBlockEntities;
-import germants.dev.fox_spirits.init.ModCreativeTabs;
-import germants.dev.fox_spirits.init.ModItems;
-import germants.dev.fox_spirits.init.ModBlocks;
-
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -24,6 +19,8 @@ public class FoxSpirits implements ModInitializer {
         ModItems.init();
         ModBlocks.init();
 		ModBlockEntities.init();
+		ModAttachments.init();
+		ModPackets.init();
 	}
 
 	public static Identifier id(String path) {

@@ -15,6 +15,12 @@
   "kitsune_merchant.title": "%s - %s",
   "kitsune_merchant.level.1": "Awakened",
   "kitsune_merchant.level.2": "Devoted",
-  "kitsune_merchant.level.3": "Ascended"
+  "kitsune_merchant.level.3": "Ascended",
+
+  "key.category.fox_spirits.kitsune": "Fox Spirits",
+  "key.fox_spirits.foxy_sleep": "Fox Sleep Position",
+  "key.fox_spirits.foxy_sit": "Fox Sitting Position",
+
+  "attribute.name.fox_spirits.transformation": "Transformation"
 
 }

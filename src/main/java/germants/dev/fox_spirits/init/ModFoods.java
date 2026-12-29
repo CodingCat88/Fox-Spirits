@@ -1,5 +1,6 @@
 package germants.dev.fox_spirits.init;
 
+import germants.dev.fox_spirits.FoxSpirits;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.component.Consumable;
@@ -19,4 +20,8 @@ public class ModFoods {
 
     public static final Consumable SOY_MILK_CONSUMABLE = Consumables.defaultDrink()
             .onConsume(ClearAllStatusEffectsConsumeEffect.INSTANCE).build();
+
+    public static void init() {
+        FoxSpirits.LOGGER.info("Registering Mod Foods for " + FoxSpirits.MOD_ID);
+    }
 }

@@ -29,5 +29,7 @@ public class ModCreativeTabs {
                     .build()
     );
 
-    public static void init() {}
+    public static void init() {
+        FoxSpirits.LOGGER.info("Registering Mod Creative Tabs " + FoxSpirits.MOD_ID);
+    }
 }

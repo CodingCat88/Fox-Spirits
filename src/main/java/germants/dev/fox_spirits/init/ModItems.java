@@ -1,5 +1,6 @@
 package germants.dev.fox_spirits.init;
 
+import germants.dev.fox_spirits.init.item.KitsuneJewelItem;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -18,7 +19,7 @@ public class ModItems {
     //Please put custom item classes into org.arcticquests.dev.fox_spirits.init.item
 
     //TODO Add custom item class and handle the whole kitsune transformation there
-    public static final Item KITSUNE_JEWEL = registerItem("kitsune_jewel", properties -> new Item(
+    public static final Item KITSUNE_JEWEL = registerItem("kitsune_jewel", properties -> new KitsuneJewelItem(
             properties.rarity(Rarity.EPIC).stacksTo(1).fireResistant()
     ));
 
@@ -44,5 +45,7 @@ public class ModItems {
                 function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(FoxSpirits.MOD_ID, name)))));
     }
 
-    public static void init() {}
+    public static void init() {
+        FoxSpirits.LOGGER.info("Registering Mod Items for " + FoxSpirits.MOD_ID);
+    }
 }

@@ -15,6 +15,6 @@ public class ModBlockEntities {
 
 
     public static void init() {
-        FoxSpirits.LOGGER.info("Registering ModBlockEntities for " + FoxSpirits.MOD_ID);
+        FoxSpirits.LOGGER.info("Registering Mod Block Entities for " + FoxSpirits.MOD_ID);
     }
 }
