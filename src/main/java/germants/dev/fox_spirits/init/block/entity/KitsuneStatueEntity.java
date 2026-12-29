@@ -1,5 +1,6 @@
 package germants.dev.fox_spirits.init.block.entity;
 
+import germants.dev.fox_spirits.init.ModBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -48,12 +49,18 @@ public class KitsuneStatueEntity extends BlockEntity implements Merchant {
         if (this.level instanceof ServerLevel serverLevel) {
             if (this.offers == null) {
                 this.offers = new MerchantOffers();
-                this.offers.add(new MerchantOffer(new ItemCost(Items.EMERALD, 5),
-                        new ItemStack(ModItems.KITSUNE_JEWEL),
+                this.offers.add(new MerchantOffer(new ItemCost(Items.EMERALD, 4),
+                        new ItemStack(ModItems.SOYBEAN),
+                        Integer.MAX_VALUE,
+                        1,
+                        0));
+                this.offers.add(new MerchantOffer(new ItemCost(ModItems.FRIED_TOFU, 3),
+                        new ItemStack(Items.EMERALD, 2),
                         Integer.MAX_VALUE,
                         2,
                         0));
             }
+
 
             return this.offers;
         } else {
@@ -74,14 +81,20 @@ public class KitsuneStatueEntity extends BlockEntity implements Merchant {
         if(this.merchantLevel < 3 && this.xp >= NEXT_LEVEL_XP_THRESHOLDS[this.merchantLevel]) {
             this.merchantLevel++;
             switch (merchantLevel) {
-                case 2 ->
-                    this.offers.add(new MerchantOffer(new ItemCost(Items.EMERALD, 5),
-                            new ItemStack(ModItems.KITSUNE_JEWEL),
+                case 2 -> {
+                    this.offers.add(new MerchantOffer(new ItemCost(ModItems.FRIED_TOFU, 5),
+                            new ItemStack(ModBlocks.PAPER_LANTERN),
                             Integer.MAX_VALUE,
                             2,
                             0));
+                    this.offers.add(new MerchantOffer(new ItemCost(ModItems.FRIED_TOFU, 6),
+                            new ItemStack(ModBlocks.STONE_LANTERN),
+                            Integer.MAX_VALUE,
+                            3,
+                            0));
+                }
                 case 3 ->
-                    this.offers.add(new MerchantOffer(new ItemCost(Items.EMERALD, 5),
+                    this.offers.add(new MerchantOffer(new ItemCost(ModItems.FRIED_TOFU, 32),
                             new ItemStack(ModItems.KITSUNE_JEWEL),
                             Integer.MAX_VALUE,
                             0,
