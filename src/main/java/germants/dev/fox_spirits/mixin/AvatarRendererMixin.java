@@ -4,7 +4,6 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import germants.dev.fox_spirits.FoxSpirits;
 import germants.dev.fox_spirits.init.ModItems;
-import germants.dev.fox_spirits.init.ModKeyMappings;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.ClientAvatarEntity;
 import net.minecraft.client.model.animal.fox.AdultFoxModel;
@@ -40,8 +39,8 @@ public abstract class AvatarRendererMixin<AvatarlikeEntity extends Avatar & Clie
     @Unique
     private static final Identifier FOX_TEXTURE = Identifier.fromNamespaceAndPath(FoxSpirits.MOD_ID, "textures/entity/kitsune.png");
     private static final Identifier FOX_SLEEPY_TEXTURE = Identifier.fromNamespaceAndPath(FoxSpirits.MOD_ID, "textures/entity/kitsune_sleep.png");
-    private static final Identifier SNOW_FOX_TEXTURE = Identifier.withDefaultNamespace("textures/entity/fox/fox_snow.png");
-    private static final Identifier SNOW_FOX_SLEEPY_TEXTURE = Identifier.withDefaultNamespace("textures/entity/fox/fox_snow_sleep.png");
+    private static final Identifier VAR1_FOX_TEXTURE = Identifier.fromNamespaceAndPath(FoxSpirits.MOD_ID, "textures/entity/kitsune_variant1.png");
+    private static final Identifier VAR1_FOX_SLEEPY_TEXTURE = Identifier.fromNamespaceAndPath(FoxSpirits.MOD_ID, "textures/entity/kitsune_variant1_sleep.png");
 
     @Unique
     private FoxModel foxyModel;
@@ -97,22 +96,22 @@ public abstract class AvatarRendererMixin<AvatarlikeEntity extends Avatar & Clie
                         (UvMapping)null,
                         state.outlineColor);
             }
-            if(!foxyRenderState.isSleeping && "snow".equals(player.getAttachedOrElse(FOXY_TRANSFORMATION, "normal"))) {
+            if(!foxyRenderState.isSleeping && "var1".equals(player.getAttachedOrElse(FOXY_TRANSFORMATION, "normal"))) {
                 submitNodeCollector.submitModel(foxyModel,
                         foxyRenderState,
                         poseStack,
-                        RenderTypes.entityCutout(SNOW_FOX_TEXTURE),
+                        RenderTypes.entityCutout(VAR1_FOX_TEXTURE),
                         state.lightCoords,
                         OverlayTexture.NO_OVERLAY,
                         -1,
                         (UvMapping)null,
                         state.outlineColor);
             }
-            if(foxyRenderState.isSleeping && "snow".equals(player.getAttachedOrElse(FOXY_TRANSFORMATION, "normal"))) {
+            if(foxyRenderState.isSleeping && "var1".equals(player.getAttachedOrElse(FOXY_TRANSFORMATION, "normal"))) {
                 submitNodeCollector.submitModel(foxyModel,
                         foxyRenderState,
                         poseStack,
-                        RenderTypes.entityCutout(SNOW_FOX_SLEEPY_TEXTURE),
+                        RenderTypes.entityCutout(VAR1_FOX_SLEEPY_TEXTURE),
                         state.lightCoords,
                         OverlayTexture.NO_OVERLAY,
                         -1,

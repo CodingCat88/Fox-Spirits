@@ -37,9 +37,9 @@ public class FoxyScreen extends Screen {
             }
         }).bounds(buttonX, yo + 24, 76, 20).build();
         this.addRenderableWidget(normalFoxy);
-        Button snowyFoxy = Button.builder(Component.literal("Snowy"), (btn) -> {
+        Button snowyFoxy = Button.builder(Component.literal("Variant 1"), (btn) -> {
             if(this.minecraft.player != null) {
-                ClientPlayNetworking.send(new FoxyScreenPayloadC2S("snow"));
+                ClientPlayNetworking.send(new FoxyScreenPayloadC2S("var1"));
             }
         }).bounds(buttonX, yo + 50, 76, 20).build();
         this.addRenderableWidget(snowyFoxy);

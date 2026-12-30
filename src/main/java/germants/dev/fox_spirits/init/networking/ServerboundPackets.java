@@ -9,7 +9,7 @@ import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 public class ServerboundPackets {
     public static void handleFoxyScreenPayload(FoxyScreenPayloadC2S foxyScreenPayloadC2S, ServerPlayNetworking.Context context) {
         if("normal".equals(foxyScreenPayloadC2S.name())) context.player().setAttached(ModAttachments.FOXY_TRANSFORMATION, "normal");
-        if("snow".equals(foxyScreenPayloadC2S.name())) context.player().setAttached(ModAttachments.FOXY_TRANSFORMATION, "snow");
+        if("var1".equals(foxyScreenPayloadC2S.name())) context.player().setAttached(ModAttachments.FOXY_TRANSFORMATION, "var1");
     }
 
     public static void handleFoxyKeybindPayload(FoxyKeybindPayloadC2S foxyKeybindPayloadC2S, ServerPlayNetworking.Context context) {
