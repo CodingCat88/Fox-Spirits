@@ -10,8 +10,6 @@ import net.minecraft.network.codec.ByteBufCodecs;
 
 public class ModAttachments {
 
-    //TODO isSitting && isSleeping
-
     public static final AttachmentType<String> FOXY_TRANSFORMATION = AttachmentRegistry.create(
             FoxSpirits.id("foxy_transformation"),
             builder -> builder

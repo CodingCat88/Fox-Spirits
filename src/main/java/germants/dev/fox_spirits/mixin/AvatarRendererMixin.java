@@ -61,10 +61,10 @@ public abstract class AvatarRendererMixin<AvatarlikeEntity extends Avatar & Clie
             foxyRenderState.xRot = state.xRot;
             foxyRenderState.yRot = state.yRot;
             foxyRenderState.isCrouching = state.isCrouching;
-            if ("sleepy".equals(player.getAttachedOrElse(FOXY_POSE, "sleepy")) && !(player.getDeltaMovement().horizontalDistanceSqr() > 0.0001) && player.onGround() && !player.isShiftKeyDown()) {
+            if ("sleepy".equals(player.getAttachedOrElse(FOXY_POSE, "normal")) && !(player.getDeltaMovement().horizontalDistanceSqr() > 0.0001) && player.onGround() && !player.isShiftKeyDown()) {
                 foxyRenderState.isSleeping = true;
             } else foxyRenderState.isSleeping = state.hasPose(Pose.SLEEPING);
-            if ("sitty".equals(player.getAttachedOrElse(FOXY_POSE, "sleepy")) && !(player.getDeltaMovement().horizontalDistanceSqr() > 0.0001) && player.onGround() && !player.isShiftKeyDown()) {
+            if ("sitty".equals(player.getAttachedOrElse(FOXY_POSE, "normal")) && !(player.getDeltaMovement().horizontalDistanceSqr() > 0.0001) && player.onGround() && !player.isShiftKeyDown()) {
                 foxyRenderState.isSitting = true;
             } else foxyRenderState.isSitting = false;
             foxyRenderState.deathTime = state.deathTime;
